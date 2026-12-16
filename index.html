@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SnapLock: a private photo vault that looks like any other app</title>
+<meta name="description" content="SnapLock locks your photos and videos behind a PIN or fingerprint and hides behind an everyday app icon. Free Android download.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="snaplock-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="snaplock-icon.png" alt="" width="34" height="34">SnapLock</a>
+    <a class="btn small" href="#install">Download</a>
+  </div>
+</header>
+
+<main id="top">
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>A photo vault that looks like any other app.</h1>
+      <p class="lede">SnapLock keeps your photos and videos behind a PIN or fingerprint, and hides itself behind an everyday icon. Make it look like Weather, Notes or Calendar, and nobody picking up your phone will think twice.</p>
+      <div class="cta">
+        <a class="btn" href="https://github.com/faizanpayo29-svg/snaplock-app/releases/latest/download/SnapLock.apk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
+          Download for Android
+        </a>
+        <a class="btn ghost" href="#install">How to install</a>
+      </div>
+      <p class="facts">Free during the beta. Android 7.0 or newer. About 25 MB.</p>
+    </div>
+
+    <div class="screen" aria-label="Preview of the icons SnapLock can use">
+      <div class="grid" id="grid">
+        <button class="app" data-n="Abstract"><img src="ic-abstract.png" alt="" width="76" height="76"><span>Abstract</span></button>
+        <button class="app" data-n="Calendar"><img src="ic-calendar.png" alt="" width="76" height="76"><span>Calendar</span></button>
+        <button class="app" data-n="Documents"><img src="ic-documents.png" alt="" width="76" height="76"><span>Documents</span></button>
+        <button class="app" data-n="Files"><img src="ic-files.png" alt="" width="76" height="76"><span>Files</span></button>
+        <button class="app" data-n="Journal"><img src="ic-journal.png" alt="" width="76" height="76"><span>Journal</span></button>
+        <button class="app" data-n="Minimal"><img src="ic-minimal.png" alt="" width="76" height="76"><span>Minimal</span></button>
+        <button class="app" data-n="Music"><img src="ic-music.png" alt="" width="76" height="76"><span>Music</span></button>
+        <button class="app" data-n="Notes"><img src="ic-notes.png" alt="" width="76" height="76"><span>Notes</span></button>
+        <button class="app" data-n="Reminder"><img src="ic-reminder.png" alt="" width="76" height="76"><span>Reminder</span></button>
+        <button class="app" data-n="Scanner"><img src="ic-scanner.png" alt="" width="76" height="76"><span>Scanner</span></button>
+        <button class="app" data-n="Tasks"><img src="ic-tasks.png" alt="" width="76" height="76"><span>Tasks</span></button>
+        <button class="app" data-n="Weather"><img src="ic-weather.png" alt="" width="76" height="76"><span>Weather</span></button>
+      </div>
+      <p class="screen-note" id="note" aria-live="polite"></p>
+    </div>
+  </div>
+</div>
+
+<section id="install">
+  <div class="wrap split">
+    <div>
+      <h2>Install it in two minutes.</h2>
+      <p class="intro">SnapLock is in beta, so you install it straight from this page instead of the Play Store. Android adds a few extra prompts for apps installed this way. Here is what to expect.</p>
+      <div class="callout"><b>Updating later?</b> Download the new version and install it over the old one. Your vault stays as it is. Don't uninstall first, because uninstalling removes any photos that were never backed up.</div>
+    </div>
+    <ol class="steps">
+      <li>
+        <h3>Download the file</h3>
+        <p>It is about 25 MB. If your browser says this type of file can be harmful, choose Download anyway or Keep. That is the standard message for any app outside the Play Store.</p>
+        <a class="btn" href="https://github.com/faizanpayo29-svg/snaplock-app/releases/latest/download/SnapLock.apk">Download SnapLock.apk</a>
+      </li>
+      <li>
+        <h3>Open it</h3>
+        <p>Tap the finished download, or find SnapLock.apk in your Files app under Downloads. If Android says it can't install apps from this source, tap Settings, switch on Allow from this source, then press back.</p>
+      </li>
+      <li>
+        <h3>Tap Install</h3>
+        <p>If Play Protect shows a warning because the app is not from the Play Store, tap More details, then Install anyway.</p>
+      </li>
+      <li>
+        <h3>Create your PIN</h3>
+        <p>Open SnapLock and choose a PIN. Add fingerprint unlock if you like. Pick a PIN you will remember.</p>
+      </li>
+      <li>
+        <h3>Sign in to turn on backup</h3>
+        <p>Sign in with Google or email so your photos can be restored if you lose your phone. Without an account, everything stays on this phone only.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What's inside.</h2>
+    <div class="rows">
+      <div class="row"><h3>PIN and fingerprint</h3><p>Your vault opens only after your PIN or fingerprint. After too many wrong PINs, the app locks for a while.</p></div>
+      <div class="row"><h3>Encrypted on your phone</h3><p>Every photo and video is encrypted with AES-256 before it is saved. The key is kept in your phone's secure storage.</p></div>
+      <div class="row"><h3>A different icon and name</h3><p>Switch SnapLock to one of 12 everyday look-alikes. The icon and the name on your home screen change together.</p></div>
+      <div class="row"><h3>Import from your gallery</h3><p>Pick photos and videos from your gallery and SnapLock can remove the originals, so they stop showing up there. Copies that already synced to other apps, such as Google Photos, stay there until you delete them.</p></div>
+      <div class="row"><h3>Albums</h3><p>Sort what you keep into albums. Select many items at once to move or delete them.</p></div>
+      <div class="row"><h3>Backup and restore</h3><p>With backup on, new items upload by themselves. Videos wait for Wi-Fi. On a new phone, sign in and tap Restore.</p></div>
+      <div class="row"><h3>Screenshot block</h3><p>Turn on the privacy switch and the app can't be screenshotted or screen-recorded.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div>
+      <h2>What we can and can't see.</h2>
+    </div>
+    <div>
+      <p class="intro" style="margin-top:0">If you never sign in, or you turn backup off, nothing leaves your phone.</p>
+      <p class="intro">If you back up, your files are stored on our cloud storage, and we can check them for security and abuse. Each person's files are kept in a separate folder that only their own account can reach through the app. We do not sell your files or share them with advertisers.</p>
+      <p class="intro">The full details are in the <a href="privacy.html">privacy policy</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div><h2>Questions.</h2></div>
+    <div class="faq" style="margin-top:0">
+      <details><summary>Is SnapLock free?</summary><p>Yes. It is free while it is in beta.</p></details>
+      <details><summary>Why isn't it on the Play Store?</summary><p>We are testing with a small group first. Until then you install the file directly, and Android shows extra warnings for apps installed that way.</p></details>
+      <details><summary>Is it safe to install?</summary><p>Only install SnapLock from this page. The file is built from our own source code and signed with our own key, so later updates install over it cleanly. If someone sends you a copy somewhere else, don't install it.</p></details>
+      <details><summary>What if I forget my PIN?</summary><p>If you linked an account, tap Forgot PIN on the lock screen and sign in to set a new one. Without a linked account, the PIN can't be recovered.</p></details>
+      <details><summary>What if I lose my phone or uninstall the app?</summary><p>Photos that were backed up come back when you sign in on the new phone and tap Restore. Photos that were never backed up are lost with the phone.</p></details>
+      <details><summary>Does it work on iPhone?</summary><p>Not yet. SnapLock is for Android 7.0 and newer.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <h2>Keep it to yourself.</h2>
+    <div class="cta">
+      <a class="btn" href="https://github.com/faizanpayo29-svg/snaplock-app/releases/latest/download/SnapLock.apk">Download for Android</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 SnapLock</span>
+    <nav><a href="privacy.html">Privacy policy</a><a href="mailto:faizanpayo29@gmail.com">Contact</a></nav>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var notes = {
+    Abstract:"an abstract art app", Calendar:"a calendar", Documents:"a documents app", Files:"a file manager",
+    Journal:"a journal", Minimal:"a minimal circle icon", Music:"a music player", Notes:"a notes app",
+    Reminder:"a reminder app", Scanner:"a scanner", Tasks:"a to-do list", Weather:"a weather app"
+  };
+  var note = document.getElementById('note');
+  var apps = document.querySelectorAll('.app');
+  function pick(btn){
+    apps.forEach(function(a){ a.setAttribute('aria-pressed', a === btn ? 'true' : 'false'); });
+    var n = btn.getAttribute('data-n');
+    note.innerHTML = 'SnapLock as <b>' + n + '</b>: on your home screen it looks like ' + notes[n] + '. Tap it, enter your PIN, and your vault opens.';
+  }
+  apps.forEach(function(a){ a.addEventListener('click', function(){ pick(a); }); });
+  pick(document.querySelector('[data-n="Weather"]'));
+})();
+</script>
+</body>
+</html>
